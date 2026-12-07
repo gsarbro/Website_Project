@@ -1,0 +1,178 @@
+
+body {
+    background-color: #eae4d8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #262b24;
+    margin: 0;
+}
+
+.navigation {
+    background-color: #262b24;
+    padding: 20px;
+    text-align: right;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.navigation .app-link {
+    display: inline-block;
+    margin: 0 15px;
+    padding: 10px 16px;
+    border: 2px solid #eae4d8;
+    border-radius: 8px;
+    background-color: #4b5339;
+}
+
+.navigation .app-link:hover,
+.navigation .app-link:focus {
+    background-color: #262b24;
+}
+
+.header {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("images/jeep-background.jpeg");
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+.header h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.content h2 {
+    color: #4b5339;
+}
+
+li {
+    line-height: 1.8;
+}
+
+.footer {
+    background-color: #262b24;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.photo-card {
+    background-color: #f5f2eb;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.photo-card h3 {
+    color: #4b5339;
+    margin: 15px;
+}
+
+.photo-card p {
+    padding: 0 15px 15px;
+    line-height: 1.6;
+}
+
+.video-section {
+    text-align: center;
+}
+
+.video-player {
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 9 / 16;
+    margin: 20px auto 0;
+    overflow: hidden;
+    border: 4px solid #4b5339;
+    border-radius: 12px;
+    background-color: #262b24;
+}
+
+.video-player iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tableau-section {
+    text-align: center;
+}
+
+.tableau-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    margin: 20px auto 0;
+    overflow: hidden;
+    border: 4px solid #4b5339;
+    border-radius: 12px;
+    background-color: #262b24;
+}
+
+.tableauPlaceholder,
+.tableauPlaceholder .tableauViz {
+    width: 100% !important;
+}
+
+.tableauPlaceholder .tableauViz {
+    height: 1027px !important;
+}
+
+.tableauPlaceholder {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.tableau-credit {
+    margin: 16px 0 0;
+    color: #626b76;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 700px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .tableauPlaceholder .tableauViz {
+        height: 720px !important;
+    }
+}
